@@ -1,0 +1,52 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.top{
+    width: 100%;
+    background: #fff;
+}
+.stop{
+    width: 95%;
+ background: #000; 
+ margin: auto; 
+ display: flex;
+ justify-content: right; 
+ height: 50px;
+}
+.ulteam{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.but{
+    background-color: red;
+    color: #fff;
+    height: 30px;
+    margin-top: 10px;
+    margin-left: 30px;
+    margin-right: 10px;
+    border-radius: 7px;
+    border: none;
+    padding: 0 5px;
+    cursor:pointer;
+}
+.ulteam li a{
+ color: #fff;
+ text-decoration: none;
+
+}
+.ulteam li{
+    list-style: none;
+} */
+
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: aqua;
+}
